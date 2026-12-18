@@ -1,0 +1,70 @@
+{
+  "boutique": {
+    "nom": "PonteCaisse - Boutique",
+    "devise": "FCFA",
+    "tva": 18,
+    "centimeAdditionnel": 5
+  },
+  "vendeurs": [
+    "Vendeur 1",
+    "Vendeur 2",
+    "Vendeur 3"
+  ],
+  "produits": [
+    {
+      "id": "A01",
+      "nom": "Pain 250 g",
+      "categorie": "Alimentation",
+      "prixVente": 200,
+      "prixAchat": 140,
+      "stock": 40,
+      "seuilAlerte": 10
+    },
+    {
+      "id": "A02",
+      "nom": "Sucre en morceaux 1 kg",
+      "categorie": "Alimentation",
+      "prixVente": 1000,
+      "prixAchat": 780,
+      "stock": 12,
+      "seuilAlerte": 5
+    },
+    {
+      "id": "A03",
+      "nom": "Sardines (boîte)",
+      "categorie": "Conserves",
+      "prixVente": 500,
+      "prixAchat": 350,
+      "stock": 30,
+      "seuilAlerte": 10
+    },
+    {
+      "id": "A04",
+      "nom": "Eau minérale 1,5 L",
+      "categorie": "Boissons",
+      "prixVente": 500,
+      "prixAchat": 300,
+      "stock": 24,
+      "seuilAlerte": 12
+    },
+    {
+      "id": "A05",
+      "nom": "Savon de toilette",
+      "categorie": "Hygiène",
+      "prixVente": 400,
+      "prixAchat": 260,
+      "stock": 18,
+      "seuilAlerte": 6
+    },
+    {
+      "id": "A06",
+      "nom": "Lait concentré sucré",
+      "categorie": "Alimentation",
+      "prixVente": 750,
+      "prixAchat": 560,
+      "stock": 9,
+      "seuilAlerte": 6
+    }
+  ],
+  "_note": "Les prix d'achat et catégories sont fictifs et ajoutés pour la démonstration. Les prix de vente, stocks et seuils reprennent le sujet. TVA 18 % + centime additionnel 5 % de la TVA."
+}

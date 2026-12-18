@@ -1,0 +1,6 @@
+{
+  "name": "CAISSE PRO",
+  "description": "Application PWA de caisse de boutique hors ligne avec TVA 18 %, centime additionnel 5 %, gestion de stock, tickets imprimables et statistiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
